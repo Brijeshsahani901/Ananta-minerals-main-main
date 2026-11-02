@@ -3381,5 +3381,104 @@ export const whatsnew = [
     date: "16 October 2026",
     img: "",
   },
+  {
+    id: 296,
+    title: "India takes a 45-member critical-minerals delegation to Australia as KABIL screens five projects",
+    description:
+      "India's mines minister led officials and PSU executives to IMARC 2026 to pursue investment, supply, processing, and technology opportunities; KABIL was reported to be conducting due diligence on two lithium and three cobalt projects in Australia.",
+    downloadUrl: "#",
+    path: "https://www.moneycontrol.com/news/business/reddy-to-lead-45-member-delegation-to-australia-for-scouting-critical-mineral-assets-14058564.html",
+    author: "Moneycontrol",
+    date: "23 October 2026",
+    img: "",
+  },
+  {
+    id: 297,
+    title: "Rio Tinto opens two Argentine lithium projects after a $1.4 billion investment",
+    description:
+      "The Fenix 1B expansion and new Sal de Vida operation have begun ramping up after achieving first production in the second quarter; together they are designed to add 25,000 tonnes of annual lithium-carbonate-equivalent capacity.",
+    downloadUrl: "#",
+    path: "https://www.riotinto.com/en/news/releases/2026/rio-tinto-celebrates-opening-of-1-4-billion-lithium-projects-in-argentina",
+    author: "Rio Tinto",
+    date: "29 October 2026",
+    img: "",
+  },
+  {
+    id: 298,
+    title: "Australia conditionally backs new rare-earth and tantalum supply with public financing",
+    description:
+      "Export Finance Australia conditionally approved up to A$70 million for Astron's Donald mineral-sands project, while the National Reconstruction Fund conditionally approved A$110 million; EFA also conditionally approved a US$41.4 million loan for Global Advanced Metals' tantalum production.",
+    downloadUrl: "#",
+    path: "https://www.minister.industry.gov.au/t-ayres/media/more-investment-more-jobs-australias-critical-minerals-future",
+    author: "Australian Department of Industry, Science and Resources",
+    date: "27 October 2026",
+    img: "",
+  },
+  {
+    id: 299,
+    title: "US launches a national battery strategy and manufacturing accelerator",
+    description:
+      "The Energy Department set goals for a fully integrated domestic battery supply chain by 2030 and technology and manufacturing leadership by 2035, while launching the BattMan consortium to move advanced battery processes from laboratories into scalable production.",
+    downloadUrl: "#",
+    path: "https://www.energy.gov/cmei/articles/does-office-critical-minerals-and-energy-innovation-unveils-new-strategy-and",
+    author: "US Department of Energy",
+    date: "28 October 2026",
+    img: "",
+  },
+  {
+    id: 300,
+    title: "Malaysia issues a first research export permit under its eased rare-earth rules",
+    description:
+      "DTEC received permission to export up to 700 tonnes of rare-earth carbonate from Perak to the United States for separation and refining research, with an initial shipment of about 30 tonnes expected; the permit does not yet represent commercial refining capacity.",
+    downloadUrl: "#",
+    path: "https://www.marketscreener.com/news/dtec-granted-permit-to-ship-raw-rare-earths-from-malaysia-to-us-for-research-ceo-says-ce785cddd981ff21",
+    author: "Reuters",
+    date: "27 October 2026",
+    img: "",
+  },
+  {
+    id: 301,
+    title: "Korean magnet expansion moves into installation and commissioning",
+    description:
+      "Evolution Metals & Technologies said all 57 containers of production equipment had reached its Pohang site and commissioning work was beginning; the expansion targets about 10,000 tonnes of annual rare-earth magnet capacity, including roughly 6,000 tonnes of high-performance sintered magnets, once completed.",
+    downloadUrl: "#",
+    path: "https://investors.evolution-metals.com/news/emat-20261028-evolution-metals-technologies-confirms-delivery-of-all-57-ul",
+    author: "Evolution Metals & Technologies",
+    date: "28 October 2026",
+    img: "",
+  },
+  {
+    id: 302,
+    title: "Critical Metals' acquisition of European Lithium becomes legally effective",
+    description:
+      "A Western Australian court approved the schemes and European Lithium lodged the orders with the regulator, making the transaction effective; the deal brings the fully permitted Wolfsberg lithium project into Critical Metals' portfolio alongside the Tanbreez rare-earth project.",
+    downloadUrl: "#",
+    path: "https://www.globenewswire.com/news-release/2026/10/27/3389002/0/en/critical-metals-corp-acquisition-of-european-lithium-becomes-effective.html",
+    author: "Critical Metals Corp.",
+    date: "27 October 2026",
+    img: "",
+  },
+  {
+    id: 303,
+    title: "US adds helium to its critical-materials list",
+    description:
+      "The Energy Department formally designated helium as critical because semiconductor, quantum-computing, energy, and scientific uses have few substitutes, while limited refining capacity and long permitting timelines are increasing supply risk.",
+    downloadUrl: "#",
+    path: "https://www.energy.gov/articles/energy-department-designates-helium-critical-material-strengthen-american-manufacturing",
+    author: "US Department of Energy",
+    date: "23 October 2026",
+    img: "",
+  },
+  {
+    id: 304,
+    title: "Australia publishes its largest critical-minerals investment prospectus",
+    description:
+      "The new government prospectus identifies 94 investment-ready projects across the country, including 36 midstream projects; 29 projects were added since February, expanding the pipeline of mining, processing, and refining opportunities.",
+    downloadUrl: "#",
+    path: "https://www.minister.industry.gov.au/king/media/biggest-ever-prospectus-showcases-australias-critical-minerals-potential",
+    author: "Australian Department of Industry, Science and Resources",
+    date: "27 October 2026",
+    img: "",
+  },
 ];
 
