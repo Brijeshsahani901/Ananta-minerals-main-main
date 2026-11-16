@@ -3480,5 +3480,104 @@ export const whatsnew = [
     date: "27 October 2026",
     img: "",
   },
+  {
+    id: 305,
+    title: "India approves capital support for four lithium and nickel processing plants",
+    description:
+      "The Union Cabinet cleared a ₹2,814 crore, five-year scheme offering 30% capital subsidies for two lithium plants of at least 30,000 tonnes each and two nickel plants of at least 50,000 tonnes each, with cobalt recovery expected from nickel processing. Beneficiaries have not yet been selected; awards will follow technical qualification and least-cost financial bidding.",
+    downloadUrl: "#",
+    path: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2332490&lang=1&reg=3",
+    author: " Press Information Bureau",
+    date: "4 November 2026",
+    img: "",
+  },
+  {
+    id: 306,
+    title: "India opens new critical-mineral and exploration-licence auction rounds",
+    description:
+      "The Ministry of Mines launched its ninth critical and strategic mineral auction tranche, covering 20 blocks, alongside 11 exploration-licence blocks for copper, vanadium, rare earths, potash and halite. Tender sales began on 5 November, and bids are due in January 2027; no blocks have yet been awarded under these rounds.",
+    downloadUrl: "#",
+    path: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2333123&lang=2&reg=48",
+    author: "Press Information Bureau",
+    date: "5 November 2026",
+    img: "",
+  },
+  {
+    id: 307,
+    title: "EU and Canada create a route for European financing of Canadian critical minerals",
+    description:
+      "The European Investment Bank and Canada signed a framework agreement that enables EIB investment in Canada, with critical raw-material projects identified as an early focus. The agreement is intended to support mining and processing investment while diversifying European supply, but individual project financings will still require separate approvals.",
+    downloadUrl: "#",
+    path: "https://www.eib.org/en/press/all/2026-398-eib-and-canada-open-new-chapter-for-investment-at-eu-canada-summit",
+    author: "European Investment Bank",
+    date: "30 October 2026",
+    img: "",
+  },
+  {
+    id: 308,
+    title: "Canada’s budget proposes renewed critical-mineral funding and longer exploration tax credits",
+    description:
+      "Budget 2026 proposes C$424.4 million over four years to renew the Canadian Critical Minerals Strategy and a five-year extension of mineral exploration tax credits to March 2032, with antimony added to the critical-mineral credit. The exploration measures are expected to provide C$956 million of support over five years, subject to parliamentary approval.",
+    downloadUrl: "#",
+    path: "https://budget.canada.ca/2026/report-rapport/chap1-en.html",
+    author: "Government of Canada",
+    date: "4 November 2026",
+    img: "",
+  },
+  {
+    id: 309,
+    title: "Viridis and Solvay convert their rare-earth partnership into a binding supply agreement",
+    description:
+      "Viridis agreed to supply Solvay with mixed rare-earth carbonate from Brazil’s Colossus project from 2028, with minimum volumes covering about 70% of anticipated neodymium, praseodymium, dysprosium and terbium output during the initial term. Solvay plans to separate the material at La Rochelle, while the agreement also supports project financing and advanced processing work in Brazil.",
+    downloadUrl: "#",
+    path: "https://www.solvay.com/en/press-release/solvay-and-viridis-sign-long-term-agreement-rare-earth-materials-supply",
+    author: " Solvay",
+    date: "4 November 2026",
+    img: "",
+  },
+  {
+    id: 310,
+    title: "India reserves lithium-ion battery black mass for domestic recovery",
+    description:
+      "The DGFT moved specified lithium-ion battery black mass under ITC(HS) 85491400 from free to prohibited export status with immediate effect, retaining more battery-recycling feedstock for domestic recovery of lithium, cobalt, nickel and manganese.",
+    downloadUrl: "#",
+    path: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335019&lang=1&reg=3",
+    author: "Press Information Bureau",
+    date: "11 November 2026",
+    img: "",
+  },
+  {
+    id: 311,
+    title: "TACC wins a ₹609.5 crore incentive for synthetic-graphite anode production",
+    description:
+      "HEG Advanced Materials subsidiary TACC received an approval letter under the Electronics Component Manufacturing Scheme for its Dewas project in Madhya Pradesh, supporting planned Indian production of synthetic graphite anode material for lithium-ion cells.",
+    downloadUrl: "#",
+    path: "https://nsearchives.nseindia.com/corporate/HEGAM_11112026085043_StEX_TACC_Subsidy_Press_release.pdf",
+    author: "HEG Advanced Materials / NSE",
+    date: "11 November 2026",
+    img: "",
+  },
+  {
+    id: 312,
+    title: "China extends the pause on expanded rare-earth and battery-material controls",
+    description:
+      "China’s commerce ministry and customs agency continued the suspension of six 2025 export-control measures from 11 November 2026 through 10 January 2027. The deferred measures cover additional rare earths, processing equipment and technology, certain battery and graphite materials, and extraterritorial rare-earth rules.",
+    downloadUrl: "#",
+    path: "https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_49ee4b8ac7f14aa892b9e66c14f7a328.html",
+    author: "Ministry of Commerce of the People’s Republic of China",
+    date: "9 November 2026",
+    img: "",
+  },
+  {
+    id: 313,
+    title: "Kangankunde secures a binding monazite-concentrate offtake",
+    description:
+      "Lindian Resources signed a binding term sheet covering 10,000 dry tonnes from Stage 1 of its Malawi rare-earth project and 20,000 tonnes a year from Stage 2 for an unnamed established global refiner. The pricing basket includes magnet rare earths such as neodymium, praseodymium, dysprosium and terbium.",
+    downloadUrl: "#",
+    path: "https://announcements.asx.com.au/asxpdf/20261110/pdf/076f6vwzy6wmt4.pdf",
+    author: "Lindian Resources / ASX",
+    date: "10 November 2026",
+    img: "",
+  },
 ];
 

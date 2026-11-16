@@ -591,6 +591,19 @@ const DocumentSlider = () => {
       date: "October, 2026",
       category: "Industry Analysis",
     },
+
+    {
+      id: "",
+      image: `${basePath}/assets/minerals_images/quad-revisits.jpg`,
+      title:
+        "Quad Revisits the Critical Minerals and High-Tech Cooperation at G20.",
+      link: `${basePath}/supply-chain/quad-revisits`,
+      content:
+        "On October 31, 2026, at the sidelines of a G20 foreign ministers meeting in the US’s Atlanta, the foreign ministers of Quad countries, India, Japan, Australia and the US met for an impromptu interaction.",
+      author: "Aditya Pareek",
+      date: "16 Nov 2026",
+      category: "Industry Analysis",
+    },
   ];
 
   const parseDate = (dateStr) => {
