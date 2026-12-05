@@ -3579,5 +3579,115 @@ export const whatsnew = [
     date: "10 November 2026",
     img: "",
   },
+  {
+    id: 314,
+    title: "Coal India consortium advances under magnet incentive scheme",
+    description:
+      "Coal India said the Ministry of Heavy Industries issued a letter of intent naming its consortium with NFTDC the L2 bidder for a proposed 1,200-tonne-per-year sintered rare-earth magnet facility. The project remains at the initial selection stage, not production.",
+    downloadUrl: "#",
+    path: "https://www.tradingview.com/news/cnbctv:ec9385509094b:0/",
+    author: "CNBC-TV18",
+    date: "19 November 2026",
+    img: "",
+  },
+  {
+    id: 315,
+    title: "NALCO and RUSAL agree to explore scandium recovery",
+    description:
+      "The companies signed an MoU to exchange knowledge and evaluate ways to recover scandium from red mud, a residue of alumina production. The agreement is an exploratory collaboration, not a commissioned recovery plant.",
+    downloadUrl: "#",
+    path: "https://nalcoindia.com/wp-content/uploads/2026/11/seletterpr.pdf",
+    author: "NALCO",
+    date: "18 November 2026",
+    img: "",
+  },
+  {
+    id: 316,
+    title: "Kenya names preferred consortium for Mrima Hill minerals",
+    description:
+      "Kenya selected a US-led consortium for the niobium and rare-earth project, but the notice is not a prospecting licence. Community engagement and necessary consents remain ahead, amid local concerns about land and a protected sacred forest.",
+    downloadUrl: "#",
+    path: "https://apnews.com/article/kenya-mrima-hills-minerals-510f8850db4308eefdfac88996f6116b",
+    author: "Associated Press",
+    date: "19 November 2026",
+    img: "",
+  },
+  {
+    id: 317,
+    title: "Malaysia and France set out rare-earth processing partnership",
+    description:
+      "French President Emmanuel Macron said a Carester-Malaco mining and processing project in Malaysia is expected to start operations in early 2027, with reserved volumes and possible refining in France. Malaysia also announced an exception to its raw rare-earth export policy for the collaboration.",
+    downloadUrl: "#",
+    path: "https://apnews.com/article/malaysia-france-rare-earths-5ceeae4468f34b70e4f6c49f9440c1a7",
+    author: "Associated Press",
+    date: "17 November 2026",
+    img: "",
+  },
+  {
+    id: 318,
+    title: "US auctions seabed mineral leases near American Samoa",
+    description:
+      "A US auction advanced exploration for seabed minerals near the territory. The leases permit initial surveys and planning, while commercial mining requires further environmental review; the process also faces legal and community opposition.",
+    downloadUrl: "#",
+    path: "https://apnews.com/article/deepsea-mining-american-samoa-oceans-trump-auction-1dad5cc71cd5b683c5d418edc3b78563",
+    author: "Associated Press",
+    date: "19 November 2026",
+    img: "",
+  },
+  {
+    id: 319,
+    title: "Wyoming rare-earth project publishes first ore reserve and prefeasibility study",
+    description:
+      "American Rare Earths reported a 116.4 million-tonne probable ore reserve for Cowboy State Mine, the first phase of Halleck Creek. Its study models about 2,500 tonnes of neodymium-praseodymium oxide annually, but further testing, permitting and financing are required before a development decision.",
+    downloadUrl: "#",
+    path: "https://investornews.com/member_news/cowboy-state-mine-prefeasibility-study-delivers-npv-uplift-and-maiden-ore-reserve/?print=pdf",
+    author: " American Rare Earths via InvestorNews",
+    date: "19 November 2026",
+    img: "",
+  },
+  {
+    id: 320,
+    title: "NALCO and NIT Rourkela agree to research mineral recovery from waste",
+    description:
+      "The partners signed an MoU covering joint research, technology transfer and process optimisation, including recovery of critical minerals from residues such as red mud and fly ash. This is a research partnership, not a commercial production announcement.",
+    downloadUrl: "#",
+    path: "https://pragativadi.com/nit-rourkela-signs-mou-with-nalco-ubc-at-icpcm-2026/",
+    author: "Pragativadi",
+    date: "3 December 2026",
+    img: "",
+  },
+  {
+    id: 321,
+    title: "Congo suspends cobalt exports until further notice",
+    description:
+      "The Democratic Republic of Congo's regulator halted cobalt exports from all categories of mining operations from 30 November, citing lower prices and rising inventories. The regulator plans to use the pause to review export limits, affecting a major source of global supply.",
+    downloadUrl: "#",
+    path: "https://apnews.com/article/congo-minerals-cobalt-exports-8940b18155b090c03e74aefe30f0ecb5",
+    author: "Associated Press",
+    date: "30 November 2026",
+    img: "",
+  },
+  {
+    id: 322,
+    title: "Brazil rare-earth project secures US processing customer",
+    description:
+      "St George Mining signed a binding five-year supply agreement for mixed rare-earth carbonate from its proposed Araxa project to Phoenix Tailings' US processing operation. Shipments are planned from 2029, subject to project milestones; economic studies at Araxa remain underway.",
+    downloadUrl: "#",
+    path: "https://announcements.asx.com.au/asxpdf/20261201/pdf/0779ngfz0gcfzd.pdf",
+    author: "St George Mining, ASX announcement",
+    date: "1 December 2026",
+    img: "",
+  },
+  {
+    id: 323,
+    title: "Malawi rare-earth plant schedules first concentrate",
+    description:
+      "Lindian Resources reported mechanical completion of the Kangankunde beneficiation plant and scheduled first monazite concentrate for the week beginning 7 December. It targets an annual rate of 20,000 tonnes of concentrate by the end of March 2027; production has not yet begun.",
+    downloadUrl: "#",
+    path: "https://wcsecure.weblink.com.au/pdf/LIN/03168315.pdf",
+    author: "Lindian Resources, ASX announcement",
+    date: "30 November 2026",
+    img: "",
+  },
 ];
 

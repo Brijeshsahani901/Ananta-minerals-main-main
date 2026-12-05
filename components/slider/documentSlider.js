@@ -604,6 +604,18 @@ const DocumentSlider = () => {
       date: "16 Nov 2026",
       category: "Industry Analysis",
     },
+    {
+      id: "",
+      image: `${basePath}/assets/minerals_images/Critical Minerals Grab Center Stage.jpg`,
+      title:
+        "Critical Minerals Grab Centre Stage for India at ASEAN, East Asia and Quad Summit.",
+      link: `${basePath}/supply-chain/critical-minerals-grabs`,
+      content:
+        "In what is a modern feat of goal oriented diplomacy, Indian Prime Minister Narendra Modi participated in the twenty third ASEAN-India Summit, the twenty first East Asia Summit (EAS), and the Quad Leaders&#39;s Summit in Manila, Philippines, between November 16–17, 2026.",
+      author: "Aditya Pareek",
+      date: "November 2026",
+      category: "Industry Analysis",
+    },
   ];
 
   const parseDate = (dateStr) => {
