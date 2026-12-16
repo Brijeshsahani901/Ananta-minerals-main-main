@@ -44,6 +44,7 @@ import IndiaNetZeroMinerals from "../infographics/IndiaNetZeroMinerals";
 import GreenHydrogenElectrolysers from "../infographics/GreenHydrogenElectrolysers";
 import FertilizerCrossfire from "../infographics/FertilizerCrossfire";
 import MofcomAnnouncement48 from "../infographics/MofcomAnnouncement48";
+import PortentialofLongTermMineral from "../infographics/PortentialofLongTermMineral";
 import clsx from "clsx";
 
 const BlackWrapper = ({ children }) => {
@@ -66,6 +67,9 @@ const BlackWrapper = ({ children }) => {
 
 export default function TechnologySlider() {
   const slides = [
+    <BlackWrapper key="potential-long-term-mineral">
+      <PortentialofLongTermMineral />
+    </BlackWrapper>,
     <BlackWrapper key="mofcom-announcement-48">
       <MofcomAnnouncement48 />
     </BlackWrapper>,
