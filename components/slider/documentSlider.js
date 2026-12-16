@@ -601,7 +601,7 @@ const DocumentSlider = () => {
       content:
         "On October 31, 2026, at the sidelines of a G20 foreign ministers meeting in the US’s Atlanta, the foreign ministers of Quad countries, India, Japan, Australia and the US met for an impromptu interaction.",
       author: "Aditya Pareek",
-      date: "16 Nov 2026",
+      date: "November 2026",
       category: "Industry Analysis",
     },
     {
@@ -611,9 +611,21 @@ const DocumentSlider = () => {
         "Critical Minerals Grab Centre Stage for India at ASEAN, East Asia and Quad Summit.",
       link: `${basePath}/supply-chain/critical-minerals-grabs`,
       content:
-        "In what is a modern feat of goal oriented diplomacy, Indian Prime Minister Narendra Modi participated in the twenty third ASEAN-India Summit, the twenty first East Asia Summit (EAS), and the Quad Leaders&#39;s Summit in Manila, Philippines, between November 16–17, 2026.",
+        "In what is a modern feat of goal oriented diplomacy, Indian Prime Minister Narendra Modi participated in the twenty third ASEAN-India Summit, the twenty first East Asia Summit (EAS), and the Quad Leader's Summit in Manila, Philippines, between November 16–17, 2026.",
       author: "Aditya Pareek",
       date: "November 2026",
+      category: "Industry Analysis",
+    },
+    {
+      id: "",
+      image: `${basePath}/assets/minerals_images/critical-minerals-environmental.jpg`,
+      title:
+        "Critical Minerals Environmental Protection and the West’s Geopolitical Imperative",
+      link: `${basePath}/supply-chain/critical-minerals-environmental`,
+      content:
+        "In a November ruling a US federal court asserted that the National Marine Fisheries Service (NMFS), an agency of the US Government violated the country’s Endangered Species Act (ESA) when approving deep sea mining leases around Guam and Northern Mariana Islands.",
+      author: "Aditya Pareek",
+      date: "December 2026",
       category: "Industry Analysis",
     },
   ];

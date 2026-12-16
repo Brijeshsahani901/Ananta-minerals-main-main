@@ -3689,5 +3689,82 @@ export const whatsnew = [
     date: "30 November 2026",
     img: "",
   },
+  {
+    id: 324,
+    title: "India launches core-sample and targeted exploration initiatives",
+    description:
+      "The Ministry of Mines launched a national programme to preserve and use geological drill cores, alongside an initiative to focus exploration on promising mineral belts. These are broad mineral-exploration measures; the announcement does not identify a new critical-mineral discovery.",
+    downloadUrl: "#",
+    path: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347881&lang=2&reg=48",
+    author: " Press Information Bureau",
+    date: "10 December 2026",
+    img: "",
+  },
+  {
+    id: 325,
+    title: "India's magnet scheme settles rare-earth oxide allocation tie",
+    description:
+      "Mint reports that a draw placed the BaRupOn-IRP consortium ahead of Coal India for IREL oxide supplies under the magnet scheme, after both sought no sales-linked incentive. Citing two officials, it says the firms are set to receive 200 and 167 tonnes annually, respectively; the companies and ministry did not respond to its queries.",
+    downloadUrl: "#",
+    path: "https://www.livemint.com/industry/manufacturing/barupon-irp-coal-india-rare-earth-magnet-raw-material-draw-of-lots/amp-11796796418419.html",
+    author: "Mint",
+    date: "9 December 2026",
+    img: "",
+  },
+  {
+    id: 326,
+    title: "Hyderabad magnet plant is slated for December launch",
+    description:
+      "India's mines minister said Midwest Energy's rare-earth permanent magnet facility near Hyderabad would begin production on 14 December. The reported first-phase capacity is 500 tonnes a year, with commercial sales targeted for January 2027; the announcement is not confirmation of commercial sales or sustained production.",
+    downloadUrl: "#",
+    path: "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/india-to-kickstart-first-rare-earth-permanent-magnet-facility-on-dec-14/articleshow/136553791.cms",
+    author: "The Economic Times",
+    date: "8 December 2026",
+    img: "",
+  },
+  {
+    id: 327,
+    title: "EU selects 19 overseas strategic raw-material projects",
+    description:
+      "The European Commission designated projects across nine partner countries, spanning extraction, processing, recycling and integrated operations. The selection is intended to diversify supplies of materials including lithium, graphite and rare earths; strategic status does not itself mean the projects are operating.",
+    downloadUrl: "#",
+    path: "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2712/IP_26_2712_EN.pdf",
+    author: "European Commission",
+    date: "8 December 2026",
+    img: "",
+  },
+  {
+    id: 328,
+    title: "Fatal attack halts work at Pakistan copper project",
+    description:
+      "Barrick suspended operations at the undeveloped Reko Diq copper-gold project after an attack that killed eight hostages. The company gave no restart timetable, adding a serious security challenge to a project already under review.",
+    downloadUrl: "#",
+    path: "https://apnews.com/article/pakistan-canadian-mining-suspended-operations-hostages-balochistan-393310f09bc2832fe97034adbdd437a1",
+    author: "Associated Press",
+    date: "6 December 2026",
+    img: "",
+  },
+  {
+    id: 329,
+    title: "Rio Tinto commits to extending Utah copper mine",
+    description:
+      "Rio Tinto approved a $2.9 billion investment to extend Kennecott operations to at least 2041. Its Apex project includes an open-pit expansion and supporting infrastructure and is expected to deliver an additional one million tonnes of copper beyond the existing mine plan.",
+    downloadUrl: "#",
+    path: "https://www.stocktitan.net/sec-filings/RIO/6-k-rio-tinto-ltd-current-report-foreign-issuer-c22456ea430a.html",
+    author: "Rio Tinto, SEC filing",
+    date: "9 December 2026",
+    img: "",
+  },
+  {
+    id: 330,
+    title: "Spanish rare-earth project completes initial process-design work",
+    description:
+      "Tecnicas Reunidas and Osmond Resources completed the first phase of work on Spain's Orion project, including characterisation of a monazite concentrate, preliminary plant design and cost estimates. A subsequent phase will assess production of six rare-earth oxides; this is development work, not commercial operation.",
+    downloadUrl: "#",
+    path: "https://cincodias.elpais.com/companias/2026-12-09/tecnicas-reunidas-completa-la-primera-fase-de-su-proyecto-de-tierras-raras-en-espana.html",
+    author: "Cinco Dias",
+    date: "9 December 2026",
+    img: "",
+  },
 ];
 
