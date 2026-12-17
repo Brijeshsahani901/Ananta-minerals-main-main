@@ -618,7 +618,7 @@ const DocumentSlider = () => {
     },
     {
       id: "",
-      image: `${basePath}/assets/minerals_images/critical-minerals-environmental.jpg`,
+      image: `${basePath}/assets/minerals_images/Critical-Minerals-Environmental.jpg`,
       title:
         "Critical Minerals Environmental Protection and the West’s Geopolitical Imperative",
       link: `${basePath}/supply-chain/critical-minerals-environmental`,

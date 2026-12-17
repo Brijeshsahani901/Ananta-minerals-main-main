@@ -17,7 +17,7 @@ export default function IndiaCanadaCEPA() {
         {/* Full-width image */}
         <div style={{ width: "100%", background: "#f5f5f5", margin: "0px 0" }}>
           <img
-            src={`${basePath}/assets/minerals_images/critical-minerals-environmental.jpg`}
+            src={`${basePath}/assets/minerals_images/Critical-Minerals-Environmental.jpg`}
             alt="About"
             style={{
               width: "100%",
